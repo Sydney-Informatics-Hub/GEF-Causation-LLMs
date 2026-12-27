@@ -2195,18 +2195,6 @@ socks = ["socksio (==1.*)"]
 zstd = ["zstandard (>=0.18.0)"]
 
 [[package]]
-name = "httpx-sse"
-version = "0.4.3"
-description = "Consume Server-Sent Event (SSE) messages with HTTPX."
-optional = false
-python-versions = ">=3.9"
-groups = ["main"]
-files = [
-    {file = "httpx_sse-0.4.3-py3-none-any.whl", hash = "sha256:0ac1c9fe3c0afad2e0ebb25a934a59f4c7823b60792691f779fad2c5568830fc"},
-    {file = "httpx_sse-0.4.3.tar.gz", hash = "sha256:9b1ed0127459a66014aec3c56bebd93da3c1bc8bb6618c8082039a44889a755d"},
-]
-
-[[package]]
 name = "httpx2"
 version = "2.18.2"
 description = "The next generation HTTP client."
@@ -3197,31 +3185,6 @@ together = ["langchain-together"]
 xai = ["langchain-xai"]
 
 [[package]]
-name = "langchain-community"
-version = "0.4.2"
-description = "Community contributed LangChain integrations."
-optional = false
-python-versions = "<4.0.0,>=3.10.0"
-groups = ["main"]
-files = [
-    {file = "langchain_community-0.4.2-py3-none-any.whl", hash = "sha256:84dd8c5122532394d5b6849a5fc9995ef28e4f77227daeb09f24b3d942e9e466"},
-    {file = "langchain_community-0.4.2.tar.gz", hash = "sha256:a99308160d53d7e9b5965ee665e5173709914338210089fd5788ad724432c21e"},
-]
-
-[package.dependencies]
-aiohttp = ">=3.8.3,<4.0.0"
-httpx-sse = ">=0.4.0,<1.0.0"
-langchain-classic = ">=1.0.7,<2.0.0"
-langchain-core = ">=1.4.0,<2.0.0"
-langsmith = ">=0.1.125,<1.0.0"
-numpy = {version = ">=1.26.2", markers = "python_version < \"3.13\""}
-pydantic-settings = ">=2.10.1,<3.0.0"
-pyyaml = ">=5.3.0,<7.0.0"
-requests = ">=2.32.5,<3.0.0"
-sqlalchemy = ">=1.4.0,<3.0.0"
-tenacity = ">=8.1.0,!=8.4.0,<10.0.0"
-
-[[package]]
 name = "langchain-core"
 version = "1.9.7"
 description = "Building applications with LLMs through composability"
@@ -3390,9 +3353,9 @@ files = []
 develop = false
 
 [package.dependencies]
-langchain-community = "^0.4"
 langchain-core = "^1.0"
 langchain-openai = "^1.0"
+numpy = ">=1.26"
 tiktoken = ">=0.7"
 toml = "^0.10"
 urllib3 = "^2.8.0"
@@ -3400,8 +3363,8 @@ urllib3 = "^2.8.0"
 [package.source]
 type = "git"
 url = "https://github.com/Sydney-Informatics-Hub/llm-experiments.git"
-reference = "342199510a41cc64b2c030a0bf28ef83ca39400e"
-resolved_reference = "342199510a41cc64b2c030a0bf28ef83ca39400e"
+reference = "86ced344669f19ef05ea65990761269adcfe3031"
+resolved_reference = "86ced344669f19ef05ea65990761269adcfe3031"
 
 [[package]]
 name = "llvmlite"
@@ -6043,31 +6006,6 @@ files = [
 typing-extensions = ">=4.16.0"
 
 [[package]]
-name = "pydantic-settings"
-version = "2.16.4"
-description = "Settings management using Pydantic"
-optional = false
-python-versions = ">=3.11"
-groups = ["main"]
-files = [
-    {file = "pydantic_settings-2.16.4-py3-none-any.whl", hash = "sha256:4847e7bee4579e8cc3c74beb22e462807270811e6aaadb4d07271a481e9daa75"},
-    {file = "pydantic_settings-2.16.4.tar.gz", hash = "sha256:673acf91cd87e608bdebb9fe45796ba643714357299f9484642d5601b145b508"},
-]
-
-[package.dependencies]
-pydantic = ">=2.7.0"
-python-dotenv = ">=1.2.2"
-typing-extensions = ">=4.0.0"
-typing-inspection = ">=0.4.0"
-
-[package.extras]
-aws-secrets-manager = ["boto3 (>=1.35.0)"]
-aws-systems-manager = ["boto3 (>=1.35.0)"]
-azure-key-vault = ["azure-identity (>=1.16.0)", "azure-keyvault-secrets (>=4.8.0)"]
-gcp-secret-manager = ["google-cloud-secret-manager (>=2.23.1)"]
-yaml = ["pyyaml (>=6.0.1)"]
-
-[[package]]
 name = "pygments"
 version = "2.21.1"
 description = "Pygments is a syntax highlighting package written in Python."
@@ -6263,21 +6201,6 @@ files = [
 
 [package.dependencies]
 tzdata = "*"
-
-[[package]]
-name = "python-dotenv"
-version = "1.2.5"
-description = "Read key-value pairs from a .env file and set them as environment variables"
-optional = false
-python-versions = ">=3.10"
-groups = ["main"]
-files = [
-    {file = "python_dotenv-1.2.5-py3-none-any.whl", hash = "sha256:073c49d7fb901a4825ab4a42bb8c4b18e1a13b7b920344888a6f40dc1f9ae300"},
-    {file = "python_dotenv-1.2.5.tar.gz", hash = "sha256:1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245"},
-]
-
-[package.extras]
-cli = ["click (>=5.0)"]
 
 [[package]]
 name = "python-json-logger"
@@ -9556,4 +9479,4 @@ cffi = ["cffi (>=2.1.0) ; platform_python_implementation != \"PyPy\""]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11.5,<3.13"
-content-hash = "cd0b4f0174aa2e16b4bbbbdc0b58ccc637ac4673548207ded4cfea754c6356c2"
+content-hash = "e502583889593d4790848a58104175682d1cbc1e21336f5bac00ed1ddb93374a"

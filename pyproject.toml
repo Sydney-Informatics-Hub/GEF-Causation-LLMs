@@ -9,7 +9,7 @@ packages = [{ include = "causation" }]
 [tool.poetry.dependencies]
 python = ">=3.11.5,<3.13"
 urllib3 = "^2.8.0"
-llm_experiments = { git = "https://github.com/Sydney-Informatics-Hub/llm-experiments.git", rev = "342199510a41cc64b2c030a0bf28ef83ca39400e" }
+llm_experiments = { git = "https://github.com/Sydney-Informatics-Hub/llm-experiments.git", rev = "86ced344669f19ef05ea65990761269adcfe3031" }
 pandas = "^2.1"
 openai = ">=2"
 langchain-classic = "^1.0"  # StructuredOutputParser in causation-bootstrap.ipynb
