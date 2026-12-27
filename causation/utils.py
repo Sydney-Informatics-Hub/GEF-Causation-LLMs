@@ -8,7 +8,7 @@ import logging
 
 import openai
 import panel as pn
-from openai.error import AuthenticationError, APIConnectionError
+from openai import AuthenticationError, APIConnectionError
 
 logger = logging.getLogger(__name__)
 
@@ -49,7 +49,7 @@ def openai_apikey_input():
             if len(key) == 51:
                 try:
                     openai.api_key = key
-                    _ = openai.Model.list()
+                    _ = openai.models.list()
                     os.environ['OPENAI_API_KEY'] = key
                     return "Valid API Key. Please continue."
                 except AuthenticationError as ae:
